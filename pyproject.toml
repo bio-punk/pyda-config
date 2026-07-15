@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyda"
+version = "0.1.0"
+description = "Python Dict Annotation — 受限字面量子集的 .da.py 配置文件校验与加载"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "wangzk" }]
+keywords = ["config", "dict", "literal", "ast", "annotation", "validation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Installation :: Setup",
+]
+dependencies = []  # 纯标准库
+
+[project.scripts]
+pyda = "pyda.__main__:main"
+
+[tool.setuptools]
+packages = ["pyda"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
