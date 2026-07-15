@@ -3,20 +3,33 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pyda"
-version = "0.1.0"
+name = "pyda-config"
+version = "0.0.1"
 description = "Python Dict Annotation — 受限字面量子集的 .da.py 配置文件校验与加载"
-readme = "README.md"
+readme = {file = "README.md", content-type = "text/markdown"}
 requires-python = ">=3.8"
 license = { text = "MIT" }
-authors = [{ name = "wangzk" }]
+authors = [{ name = "wangzk", email = "biocory42@gmail.com" }]
 keywords = ["config", "dict", "literal", "ast", "annotation", "validation"]
 classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Libraries :: Python Modules",
-    "Topic :: System :: Installation :: Setup",
+    "Topic :: Text Processing",
 ]
 dependencies = []  # 纯标准库
+
+[project.urls]
+# Homepage = "https://github.com/<user>/pyda"  # 仓库公开后补上
 
 [project.scripts]
 pyda = "pyda.__main__:main"

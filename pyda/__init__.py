@@ -15,7 +15,7 @@ import ast
 from dataclasses import dataclass
 from pathlib import Path
 
-__version__ = "0.1.0"
+__version__ = "0.0.1"
 
 __all__ = ["check", "check_many", "load", "DaCheckError", "ALLOWED_NODES"]
 
